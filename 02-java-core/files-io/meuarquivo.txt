@@ -1,0 +1,3 @@
+Olá, Kotlin!
+Este é um arquivo criado com File.
+Nova linha adicionada!
