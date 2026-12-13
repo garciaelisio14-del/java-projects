@@ -1,0 +1,21 @@
+# Compiled / build output
+*.class
+out/
+target/
+build/
+dist/
+*.jar
+*.war
+
+# IDEs
+.idea/
+*.iml
+nbproject/private/
+.vscode/
+.classpath
+.project
+.settings/
+
+# Secrets and local config
+.env
+*.swp
